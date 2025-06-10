@@ -33,6 +33,6 @@ La plataforma ha sido desarrollada utilizando **Java EE** para la lógica, **JSP
 - Visualicacion del contenido subido por otros usuarios
 
 ---
-
-### Si quieres clonar e instalarte el proyecto sigue esta [**guia**](https://github.com/lops16/App_media_library/wiki/Guia-de-instalaci%C3%B3n) para saber lo que necesitas
+## Como instalar
+Si quieres clonar e instalarte el proyecto sigue esta [**guia**](https://github.com/lops16/App_media_library/wiki/Guia-de-instalaci%C3%B3n) para saber lo que necesitas
 
