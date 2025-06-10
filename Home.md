@@ -34,9 +34,5 @@ La plataforma ha sido desarrollada utilizando **Java EE** para la lógica, **JSP
 
 ---
 
-## Estructura del Proyecto
-### Organizacion de paquetes
-* **com.ipartek**: este paquete contendra las claves java que cargara el proyecto
-* **com.ipartek.modelo**: Gestion de la DB
-* **com.ipartek.modelo.dto**: Clases que se encargan de enlazar con las tablas de la BD
+### Si quieres clonar e instalarte el proyecto sigue esta [**guia**](https://github.com/lops16/App_media_library/wiki/Guia-de-instalaci%C3%B3n) para saber lo que necesitas
 
